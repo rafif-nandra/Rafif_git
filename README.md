@@ -290,5 +290,4 @@ Response:
 
 \## Video Presentasi
 
-\[Link video presentasi]([https://youtu.be/wmpXgiKvK78](https://youtu.be/wmpXgiKvK78))
-
+\[Link video presentasi]
